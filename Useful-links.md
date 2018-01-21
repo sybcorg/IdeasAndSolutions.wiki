@@ -1,0 +1,1 @@
+https://hackernoon.com/xor-the-magical-bit-wise-operator-24d3012ed821
